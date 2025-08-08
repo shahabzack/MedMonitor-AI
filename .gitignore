@@ -1,0 +1,10 @@
+medai/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.ipynb_checkpoints/
+
+# VSCode settings (optional)
+.vscode/
